@@ -1,0 +1,14 @@
+LICENSE
+README.md
+setup.cfg
+setup.py
+src/HotReload/HotReload.py
+src/HotReload/__init__.py
+src/HotReload/main.py
+src/hotreload.egg-info/PKG-INFO
+src/hotreload.egg-info/SOURCES.txt
+src/hotreload.egg-info/dependency_links.txt
+src/hotreload.egg-info/entry_points.txt
+src/hotreload.egg-info/not-zip-safe
+src/hotreload.egg-info/requires.txt
+src/hotreload.egg-info/top_level.txt
